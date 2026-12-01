@@ -64,21 +64,42 @@
     </article>
 
     <article class="project">
-      <h3><span class="fr">SportShield et WormE, deux prototypes connectés</span><span class="en">SportShield and WormE, two connected prototypes</span></h3>
+      <h3><span class="fr">SportShield, antivol connecté pour skis</span><span class="en">SportShield, connected anti-theft lock for skis</span></h3>
       <p class="meta"><span class="fr">Coris Innovation, alternance BUT, 2023 – 2024</span><span class="en">Coris Innovation, apprenticeship, 2023 – 2024</span></p>
       <div class="p-body">
         <div class="p-text">
-          <h4><span class="fr">Les projets</span><span class="en">The projects</span></h4>
-          <p><span class="fr">SportShield, un antivol connecté pour skis, et WormE, un lombricomposteur urbain connecté, au pôle Innovation.</span><span class="en">SportShield, a connected anti-theft lock for skis, and WormE, a connected urban worm composter, in the Innovation unit.</span></p>
+          <h4><span class="fr">Le besoin</span><span class="en">The need</span></h4>
+          <p><span class="fr">Protéger des skis laissés en station : détecter un mouvement suspect, localiser le matériel, déclencher une alarme et se déverrouiller depuis le smartphone, sans clé.</span><span class="en">Protect skis left at a ski resort: detect suspicious movement, locate the gear, sound an alarm and unlock from the smartphone, with no key.</span></p>
           <h4><span class="fr">Mon rôle</span><span class="en">My role</span></h4>
-          <p><span class="fr">Référent électronique de l'équipe. Sur SportShield V2 : détection de mouvement par IMU, GPS, GPRS, alarme sonore, électroaimant de déverrouillage et gestion de l'énergie. Sur WormE V3 : passage en 12 V, étage de puissance du moteur, ventilation et nouveaux connecteurs pour simplifier l'assemblage.</span><span class="en">Electronics lead of the team. On SportShield V2: IMU motion detection, GPS, GPRS, siren, unlocking electromagnet and power management. On WormE V3: move to 12 V, motor power stage, ventilation and new connectors to simplify assembly.</span></p>
+          <p><span class="fr">Reprise de la V1 d'un prédécesseur pour en faire la V2 : schéma et PCB sous EasyEDA, firmware du nRF52840 (détection de mouvement par IMU, GPS, GPRS, Bluetooth vers l'appli), alarme et électroaimant de déverrouillage pilotés par MOSFET, coupure de l'alimentation des modules en veille profonde.</span><span class="en">Took over a predecessor's V1 and turned it into the V2: schematic and PCB in EasyEDA, nRF52840 firmware (IMU motion detection, GPS, GPRS, Bluetooth to the app), MOSFET-driven siren and unlocking electromagnet, module power cut-off in deep sleep.</span></p>
           <h4><span class="fr">Résultat</span><span class="en">Outcome</span></h4>
-          <p><span class="fr">Deux prototypes repris d'un prédécesseur, fiabilisés et passés à la version suivante.</span><span class="en">Two prototypes taken over from a predecessor, made reliable and brought to their next version.</span></p>
-          <p class="tech">nRF52840, BLE, GPS, GPRS, IMU, ESP32, EasyEDA</p>
+          <p><span class="fr">Détection, localisation et alarme validées, et V2 testée pendant la saison de ski par des consultants volontaires. Autonomie mesurée : 24 h en veille alarme active, loin des 7 jours visés. J'en ai trouvé la cause, la gestion de batterie intégrée au module, à reprendre en externe sur la version suivante.</span><span class="en">Detection, tracking and alarm validated, and the V2 tested during the ski season by volunteer consultants. Measured battery life: 24 h on standby with the alarm armed, far from the 7-day target. I traced it to the module's built-in battery management, to be moved to an external circuit in the next version.</span></p>
+          <p class="tech">nRF52840, C, BLE, IMU, GPS, GPRS, EasyEDA</p>
         </div>
         <div class="gallery g3">
+          <figure class="fit"><a href="images/sportshield-pcb.webp"><img src="images/sportshield-pcb.webp" loading="lazy" width="435" height="550" alt="PCB de SportShield V2 sous EasyEDA : emplacements du module SIM800L, du GPS et du Seeed XIAO nRF52840"></a><figcaption><span class="fr">Le PCB de la V2</span><span class="en">The V2 PCB</span></figcaption></figure>
           <figure><a href="images/coris-sportshield.webp"><img src="images/coris-sportshield.webp" loading="lazy" width="1087" height="647" alt="SportShield V2 ouvert : carte, batterie et buzzer dans le boîtier"></a><figcaption><span class="fr">SportShield V2 ouvert</span><span class="en">SportShield V2, opened</span></figcaption></figure>
           <figure class="fit"><a href="images/coris-sportshield-boitier.webp"><img src="images/coris-sportshield-boitier.webp" loading="lazy" width="361" height="498" alt="SportShield V2 dans son boîtier"></a><figcaption><span class="fr">Dans son boîtier</span><span class="en">In its case</span></figcaption></figure>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <h3><span class="fr">WormE, lombricomposteur connecté</span><span class="en">WormE, connected worm composter</span></h3>
+      <p class="meta"><span class="fr">Coris Innovation, alternance BUT, 2023 – 2024</span><span class="en">Coris Innovation, apprenticeship, 2023 – 2024</span></p>
+      <div class="p-body">
+        <div class="p-text">
+          <h4><span class="fr">Le besoin</span><span class="en">The need</span></h4>
+          <p><span class="fr">Un lombricomposteur d'appartement qui surveille seul ses conditions internes (température, humidité, gaz, niveau) et règle la ventilation et le mélange.</span><span class="en">An indoor worm composter that monitors its own internal conditions (temperature, humidity, gas, fill level) and controls ventilation and mixing.</span></p>
+          <h4><span class="fr">Mon rôle</span><span class="en">My role</span></h4>
+          <p><span class="fr">Reprise de la carte V2 pour en faire la V3 sous EasyEDA : passage en 12 V, alimentation par USB-C Power Delivery ou prise jack avec convertisseurs 5 V et 12 V, drivers de moteur et MOSFET des ventilateurs, un connecteur repéré par capteur. Firmware ESP32 : mesures envoyées en Wi-Fi à un serveur, actionneurs commandés par HTTP.</span><span class="en">Took over the V2 board and turned it into the V3 in EasyEDA: move to 12 V, USB-C Power Delivery or barrel-jack input with 5 V and 12 V converters, motor drivers and fan MOSFETs, one labelled connector per sensor. ESP32 firmware: readings sent over Wi-Fi to a server, actuators controlled over HTTP.</span></p>
+          <h4><span class="fr">Validation</span><span class="en">Validation</span></h4>
+          <p><span class="fr">Chaque rail d'alimentation vérifié à l'oscilloscope, et les sondes de température comparées entre elles par un script Python sur les mesures du port série.</span><span class="en">Every power rail checked with an oscilloscope, and the temperature probes compared against each other with a Python script on the serial-port readings.</span></p>
+          <p class="tech">ESP32, C, Wi-Fi, USB-C PD, <span class="fr">capteurs</span><span class="en">sensors</span> DS18B20, DHT22, MQ2, EasyEDA, Python</p>
+        </div>
+        <div class="gallery g3">
+          <figure class="fit"><a href="images/worme-carte.webp"><img src="images/worme-carte.webp" loading="lazy" width="735" height="900" alt="Carte WormE V3 assemblée : ESP32, connecteurs des capteurs, drivers de moteur, USB-C et deux prises jack"></a><figcaption><span class="fr">La carte V3 assemblée</span><span class="en">The assembled V3 board</span></figcaption></figure>
+          <figure class="fit"><a href="images/worme-pcb.webp"><img src="images/worme-pcb.webp" loading="lazy" width="584" height="620" alt="PCB de la carte WormE V3 sous EasyEDA"></a><figcaption><span class="fr">Son PCB</span><span class="en">Its PCB</span></figcaption></figure>
           <figure><a href="images/coris-worme.webp"><img src="images/coris-worme.webp" loading="lazy" width="1200" height="675" alt="Rendu 3D du lombricomposteur WormE"></a><figcaption><span class="fr">Rendu de WormE</span><span class="en">WormE render</span></figcaption></figure>
         </div>
       </div>
@@ -183,25 +204,6 @@
         <div class="gallery g2">
           <figure><a href="images/photo-avant.webp"><img src="images/photo-avant.webp" loading="lazy" width="675" height="900" alt="Photo lue telle quelle sur la clé : presque toute grise"></a><figcaption><span class="fr">Lue telle quelle sur la clé</span><span class="en">As read from the stick</span></figcaption></figure>
           <figure><a href="images/photo-apres.webp"><img src="images/photo-apres.webp" loading="lazy" width="675" height="900" alt="La même photo récupérée : la tour Eiffel illuminée"></a><figcaption><span class="fr">Après récupération</span><span class="en">After recovery</span></figcaption></figure>
-        </div>
-      </div>
-    </article>
-
-    <article class="project">
-      <h3><span class="fr">Clip à câble qui s'ouvre d'une main</span><span class="en">One-handed cable clip</span></h3>
-      <p class="meta"><span class="fr">Projet personnel, impression 3D, 2026</span><span class="en">Personal project, 3D printing, 2026</span></p>
-      <div class="p-body">
-        <div class="p-text">
-          <h4><span class="fr">Le problème</span><span class="en">The problem</span></h4>
-          <p><span class="fr">Treize versions dessinées à la main : les bras du clip étaient trop souples pour tenir un verrou fermé.</span><span class="en">Thirteen hand-drawn versions: the clip's arms were too flexible to hold a latch closed.</span></p>
-          <h4><span class="fr">Ce que j'ai fait</span><span class="en">What I built</span></h4>
-          <p><span class="fr">Un verrou indépendant des bras, et une géométrie générée par script avec ses vérifications automatiques : pièce d'un seul tenant, maillage étanche, effort sur la butée, G-code relu.</span><span class="en">A latch independent of the arms, and a script-generated geometry with automatic checks: one-piece part, watertight mesh, load on the stop, G-code verified.</span></p>
-          <p class="tech">Python, trimesh, shapely, PETG</p>
-        </div>
-        <div class="gallery g3">
-          <figure class="fit"><a href="images/clip-fonctionnement.webp"><img src="images/clip-fonctionnement.webp" loading="lazy" width="1200" height="671" alt="Les trois étapes de fermeture du clip"></a><figcaption><span class="fr">Fermeture en trois gestes</span><span class="en">Closing in three steps</span></figcaption></figure>
-          <figure class="fit"><a href="images/clip-ferme.webp"><img src="images/clip-ferme.webp" loading="lazy" width="1100" height="1000" alt="Rendu 3D du clip fermé sur un câble"></a><figcaption><span class="fr">Fermé sur le câble</span><span class="en">Closed on the cable</span></figcaption></figure>
-          <figure class="fit"><a href="images/clip-a-imprimer.webp"><img src="images/clip-a-imprimer.webp" loading="lazy" width="1100" height="1000" alt="Rendu 3D du clip ouvert, à plat pour l'impression"></a><figcaption><span class="fr">À plat pour l'impression</span><span class="en">Laid flat for printing</span></figcaption></figure>
         </div>
       </div>
     </article>
