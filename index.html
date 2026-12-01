@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pierre Praom — Portfolio</title>
+<title>Pierre Praom, portfolio</title>
 <meta name="description" content="Pierre Praom, élève ingénieur en électronique et systèmes embarqués (Mines Saint-Étienne). Projets, parcours, contact.">
 <link rel="stylesheet" href="style.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c2410c'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='15' font-weight='700' fill='white' text-anchor='middle'%3EPP%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f5fbf'/%3E%3Ctext x='16' y='21.5' font-family='sans-serif' font-size='14' font-weight='700' fill='white' text-anchor='middle'%3EPP%3C/text%3E%3C/svg%3E">
 </head>
 <body>
 
-<header>
+<header class="top">
   <div class="wrap">
     <a class="logo" href="#top">Pierre Praom</a>
     <nav>
@@ -19,7 +19,7 @@
       <a href="#competences"><span class="fr">Compétences</span><span class="en">Skills</span></a>
       <a href="#contact">Contact</a>
     </nav>
-    <button class="lang" id="lang" type="button" aria-label="Changer de langue / Switch language">EN</button>
+    <button class="lang" id="lang" type="button">English</button>
   </div>
 </header>
 
@@ -28,279 +28,275 @@
 <section class="hero">
   <div class="wrap">
     <h1>Pierre Praom</h1>
-    <p class="role">
-      <span class="fr">Élève ingénieur en électronique et systèmes embarqués</span>
-      <span class="en">Electronics and embedded systems engineering student</span>
-    </p>
-    <p class="fr">Dernière année aux Mines de Saint-Étienne (ISTP), en alternance chez Sodimas, dans l'ascenseur. Je conçois des objets connectés de bout en bout : la carte électronique, le firmware en C sur microcontrôleur et les bancs de test qui prouvent que ça marche.</p>
-    <p class="en">Final-year student at Mines Saint-Étienne (ISTP), work-study apprentice at Sodimas, an elevator manufacturer. I design connected devices end to end: the circuit board, the C firmware on the microcontroller and the test benches that prove it works.</p>
-    <p class="search">
-      <span class="fr"><strong>Je cherche un stage de fin d'études de 6 mois</strong>, d'avril à septembre 2027, de préférence à l'étranger.</span>
-      <span class="en"><strong>Looking for a 6-month final-year internship</strong>, April to September 2027, preferably abroad.</span>
-    </p>
-    <div class="buttons">
+    <p class="role"><span class="fr">Élève ingénieur en électronique et systèmes embarqués</span><span class="en">Electronics and embedded systems engineering student</span></p>
+    <p class="intro"><span class="fr">Dernière année aux Mines de Saint-Étienne (ISTP), en alternance chez Sodimas, fabricant d'ascenseurs. Je conçois des objets connectés de bout en bout : la carte électronique, le firmware en C sur microcontrôleur et les bancs de test qui prouvent que ça marche.</span><span class="en">Final-year student at Mines Saint-Étienne (ISTP), work-study apprentice at Sodimas, an elevator manufacturer. I design connected devices end to end: the circuit board, the C firmware on the microcontroller and the test benches that prove it works.</span></p>
+    <p class="search"><span class="fr">Je cherche un stage de fin d'études de 6 mois, d'avril à septembre 2027, de préférence à l'étranger.</span><span class="en">I am looking for a 6-month final-year internship, April to September 2027, preferably abroad.</span></p>
+    <div class="actions">
       <a class="btn main" href="#projets"><span class="fr">Voir mes projets</span><span class="en">See my projects</span></a>
-      <a class="btn alt" href="#contact"><span class="fr">Me contacter</span><span class="en">Contact me</span></a>
+      <a class="btn alt" href="mailto:praom.pierre@gmail.com"><span class="fr">M'écrire un e-mail</span><span class="en">Send me an email</span></a>
     </div>
   </div>
 </section>
 
-<section id="projets">
+<section class="section" id="projets">
   <div class="wrap">
     <h2><span class="fr">Projets</span><span class="en">Projects</span></h2>
-    <div class="projects">
 
-      <!-- 1. Sodimas : images autorisées, aucun chiffre (accord du tuteur à demander) -->
-      <article class="project">
-        <div class="visual"><img src="images/sodimas-carte.webp" class="contain" loading="lazy" width="459" height="404" alt="Rendu 3D de la carte électronique de l'afficheur d'étage"></div>
-        <div class="body">
-          <h3><span class="fr">Afficheur d'étage sans fil</span><span class="en">Wireless floor display</span></h3>
-          <p class="meta">Sodimas · <span class="fr">alternance ingénieur, 2024 – 2027</span><span class="en">engineering apprenticeship, 2024 – 2027</span></p>
-          <ul class="tags"><li>ESP32-S3</li><li>C / FreeRTOS</li><li>KiCad</li><li>e-paper</li><li>ESP-NOW</li></ul>
-          <dl>
-            <dt><span class="fr">Le besoin</span><span class="en">The need</span></dt>
-            <dd><span class="fr">Un afficheur d'étage pour ascenseur qui fonctionne sur batterie, sans câble, et dialogue avec la carte de commande de l'ascenseur.</span><span class="en">A battery-powered floor display for elevators, with no cable, that talks to the elevator's control board.</span></dd>
-            <dt><span class="fr">Mon rôle</span><span class="en">My role</span></dt>
-            <dd><span class="fr">Je porte le projet de bout en bout : carte électronique multicouche, firmware, liaison radio et bancs de test. J'ai animé la revue de conception avant la fabrication.</span><span class="en">I own the project end to end: multilayer circuit board, firmware, radio link and test benches. I led the design review before manufacturing.</span></dd>
-            <dt><span class="fr">Un problème résolu</span><span class="en">A problem I solved</span></dt>
-            <dd><span class="fr">L'écran e-paper bloquait le processeur et retardait les messages : j'ai séparé l'affichage et la communication sur les deux cœurs de l'ESP32, et ajouté un accusé de réception avec réémission.</span><span class="en">The e-paper refresh blocked the processor and delayed messages: I split display and communication across the ESP32's two cores and added acknowledgements with retransmission.</span></dd>
-          </dl>
+    <!-- Sodimas : images autorisées, aucun chiffre (accord du tuteur en attente) -->
+    <article class="project">
+      <h3><span class="fr">Afficheur d'étage sans fil pour ascenseur</span><span class="en">Wireless elevator floor display</span></h3>
+      <p class="meta"><span class="fr">Sodimas, alternance ingénieur, 2024 – 2027</span><span class="en">Sodimas, engineering apprenticeship, 2024 – 2027</span></p>
+      <div class="p-body">
+        <div class="p-text">
+          <h4><span class="fr">Le besoin</span><span class="en">The need</span></h4>
+          <p><span class="fr">Un afficheur d'étage qui fonctionne sur batterie, sans câble, et dialogue avec la carte de commande de l'ascenseur.</span><span class="en">A battery-powered floor display with no cable, talking to the elevator's control board.</span></p>
+          <h4><span class="fr">Mon rôle</span><span class="en">My role</span></h4>
+          <p><span class="fr">Je porte le projet de bout en bout : carte électronique multicouche, firmware, liaison radio et bancs de test. J'ai animé la revue de conception avant la fabrication.</span><span class="en">I own the project end to end: multilayer circuit board, firmware, radio link and test benches. I led the design review before manufacturing.</span></p>
+          <h4><span class="fr">Un problème résolu</span><span class="en">A problem I solved</span></h4>
+          <p><span class="fr">Le rafraîchissement de l'écran e-paper bloquait le processeur et retardait les messages. J'ai séparé l'affichage et la communication sur les deux cœurs de l'ESP32, et ajouté un accusé de réception avec réémission.</span><span class="en">The e-paper refresh blocked the processor and delayed messages. I split display and communication across the ESP32's two cores and added acknowledgements with retransmission.</span></p>
+          <p class="tech">ESP32-S3, C, FreeRTOS, KiCad, e-paper, ESP-NOW</p>
         </div>
-      </article>
+        <div class="gallery g3">
+          <figure><a href="images/sodimas-maquette.webp"><img src="images/sodimas-maquette.webp" loading="lazy" width="1000" height="750" alt="Premier montage sur plaque à trous : ESP32, alimentation et buzzer"></a><figcaption><span class="fr">Premier montage sur plaque à trous</span><span class="en">First build on stripboard</span></figcaption></figure>
+          <figure class="fit"><a href="images/sodimas-carte.webp"><img src="images/sodimas-carte.webp" loading="lazy" width="459" height="404" alt="Rendu 3D de la carte électronique sous KiCad"></a><figcaption><span class="fr">La carte sous KiCad</span><span class="en">The board in KiCad</span></figcaption></figure>
+          <figure class="fit"><a href="images/sodimas-prototype.webp"><img src="images/sodimas-prototype.webp" loading="lazy" width="430" height="573" alt="Prototype de l'afficheur sur son support d'essai"></a><figcaption><span class="fr">Prototype en essai</span><span class="en">Prototype under test</span></figcaption></figure>
+        </div>
+      </div>
+    </article>
 
-      <!-- 2. Coris -->
-      <article class="project">
-        <div class="visual"><img src="images/coris-sportshield.webp" loading="lazy" width="1087" height="647" alt="Prototype SportShield V2 ouvert : électronique dans son boîtier"></div>
-        <div class="body">
-          <h3>SportShield &amp; WormE</h3>
-          <p class="meta">Coris Innovation · <span class="fr">alternance BUT, 2023 – 2024</span><span class="en">apprenticeship, 2023 – 2024</span></p>
-          <ul class="tags"><li>nRF52840</li><li>BLE</li><li>GPS / GPRS</li><li>IMU</li><li>ESP32</li><li>EasyEDA</li></ul>
-          <dl>
-            <dt><span class="fr">Les projets</span><span class="en">The projects</span></dt>
-            <dd><span class="fr"><strong>SportShield</strong>, un antivol connecté pour skis, et <strong>WormE</strong>, un lombricomposteur urbain connecté, au pôle Innovation.</span><span class="en"><strong>SportShield</strong>, a connected anti-theft lock for skis, and <strong>WormE</strong>, a connected urban worm composter, in the Innovation unit.</span></dd>
-            <dt><span class="fr">Mon rôle</span><span class="en">My role</span></dt>
-            <dd><span class="fr">Référent électronique de l'équipe. SportShield V2 : détection de mouvement par IMU, GPS, GPRS, alarme sonore, électroaimant de déverrouillage, gestion de l'énergie. WormE V3 : passage en 12 V, étage de puissance moteur, ventilation, nouveaux connecteurs.</span><span class="en">Electronics lead of the team. SportShield V2: IMU motion detection, GPS, GPRS, siren, unlocking electromagnet, power management. WormE V3: move to 12 V, motor power stage, ventilation, new connectors.</span></dd>
-            <dt><span class="fr">Résultat</span><span class="en">Outcome</span></dt>
-            <dd><span class="fr">Deux prototypes repris d'un prédécesseur, fiabilisés et passés à la version suivante.</span><span class="en">Two prototypes taken over from a predecessor, made reliable and brought to their next version.</span></dd>
-          </dl>
+    <article class="project">
+      <h3><span class="fr">SportShield et WormE, deux prototypes connectés</span><span class="en">SportShield and WormE, two connected prototypes</span></h3>
+      <p class="meta"><span class="fr">Coris Innovation, alternance BUT, 2023 – 2024</span><span class="en">Coris Innovation, apprenticeship, 2023 – 2024</span></p>
+      <div class="p-body">
+        <div class="p-text">
+          <h4><span class="fr">Les projets</span><span class="en">The projects</span></h4>
+          <p><span class="fr">SportShield, un antivol connecté pour skis, et WormE, un lombricomposteur urbain connecté, au pôle Innovation.</span><span class="en">SportShield, a connected anti-theft lock for skis, and WormE, a connected urban worm composter, in the Innovation unit.</span></p>
+          <h4><span class="fr">Mon rôle</span><span class="en">My role</span></h4>
+          <p><span class="fr">Référent électronique de l'équipe. Sur SportShield V2 : détection de mouvement par IMU, GPS, GPRS, alarme sonore, électroaimant de déverrouillage et gestion de l'énergie. Sur WormE V3 : passage en 12 V, étage de puissance du moteur, ventilation et nouveaux connecteurs pour simplifier l'assemblage.</span><span class="en">Electronics lead of the team. On SportShield V2: IMU motion detection, GPS, GPRS, siren, unlocking electromagnet and power management. On WormE V3: move to 12 V, motor power stage, ventilation and new connectors to simplify assembly.</span></p>
+          <h4><span class="fr">Résultat</span><span class="en">Outcome</span></h4>
+          <p><span class="fr">Deux prototypes repris d'un prédécesseur, fiabilisés et passés à la version suivante.</span><span class="en">Two prototypes taken over from a predecessor, made reliable and brought to their next version.</span></p>
+          <p class="tech">nRF52840, BLE, GPS, GPRS, IMU, ESP32, EasyEDA</p>
         </div>
-      </article>
+        <div class="gallery g3">
+          <figure><a href="images/coris-sportshield.webp"><img src="images/coris-sportshield.webp" loading="lazy" width="1087" height="647" alt="SportShield V2 ouvert : carte, batterie et buzzer dans le boîtier"></a><figcaption><span class="fr">SportShield V2 ouvert</span><span class="en">SportShield V2, opened</span></figcaption></figure>
+          <figure class="fit"><a href="images/coris-sportshield-boitier.webp"><img src="images/coris-sportshield-boitier.webp" loading="lazy" width="361" height="498" alt="SportShield V2 dans son boîtier"></a><figcaption><span class="fr">Dans son boîtier</span><span class="en">In its case</span></figcaption></figure>
+          <figure><a href="images/coris-worme.webp"><img src="images/coris-worme.webp" loading="lazy" width="1200" height="675" alt="Rendu 3D du lombricomposteur WormE"></a><figcaption><span class="fr">Rendu de WormE</span><span class="en">WormE render</span></figcaption></figure>
+        </div>
+      </div>
+    </article>
 
-      <!-- 3. NECTAR -->
-      <article class="project">
-        <div class="visual light"><img src="images/nectar-machine.webp" class="contain" loading="lazy" width="800" height="1200" alt="Rendu de la machine Nectar avec son écran tactile"></div>
-        <div class="body">
-          <h3><span class="fr">NECTAR, distributeur de cocktails sans alcool</span><span class="en">NECTAR, automatic mocktail dispenser</span></h3>
-          <p class="meta"><span class="fr">Projet d'équipe (5), Mines Saint-Étienne, 2026 – 2027</span><span class="en">Team project (5 people), Mines Saint-Étienne, 2026 – 2027</span></p>
-          <ul class="tags"><li>ESP32-S3</li><li><span class="fr">IHM tactile</span><span class="en">Touch UI</span></li><li>KiCad</li><li><span class="fr">Impression 3D</span><span class="en">3D printing</span></li></ul>
-          <dl>
-            <dt><span class="fr">Le besoin</span><span class="en">The need</span></dt>
-            <dd><span class="fr">Servir vite en soirée ou en festival : cahier des charges de 10 s au plus par boisson et ±5 ml de précision.</span><span class="en">Serve fast at parties and festivals: specified at 10 s max per drink and ±5 ml accuracy.</span></dd>
-            <dt><span class="fr">Mon rôle</span><span class="en">My role</span></dt>
-            <dd><span class="fr">L'interface tactile 7" et le pilotage de la machine (firmware, simulateur sur PC), la carte fille de puissance et de pesée sous KiCad, et des pièces imprimées en 3D.</span><span class="en">The 7" touch interface and machine control (firmware, PC simulator), the power and weighing daughter board in KiCad, and 3D-printed parts.</span></dd>
-            <dt><span class="fr">Où on en est</span><span class="en">Status</span></dt>
-            <dd><span class="fr">Projet en cours, présentation finale en avril 2027.</span><span class="en">Ongoing, final presentation in April 2027.</span></dd>
-          </dl>
+    <article class="project">
+      <h3><span class="fr">NECTAR, distributeur automatique de boissons</span><span class="en">NECTAR, automatic drink dispenser</span></h3>
+      <p class="meta"><span class="fr">Projet d'équipe à 5, Mines Saint-Étienne, 2026 – 2027</span><span class="en">Team project (5 people), Mines Saint-Étienne, 2026 – 2027</span></p>
+      <div class="p-body">
+        <div class="p-text">
+          <h4><span class="fr">Le besoin</span><span class="en">The need</span></h4>
+          <p><span class="fr">Servir vite en soirée ou en festival. Le cahier des charges fixe 10 s au plus par boisson et une précision de ±5 ml.</span><span class="en">Serve fast at parties and festivals. The specification sets 10 s max per drink and ±5 ml accuracy.</span></p>
+          <h4><span class="fr">Mon rôle</span><span class="en">My role</span></h4>
+          <p><span class="fr">L'interface tactile 7" et le pilotage de la machine (firmware et simulateur sur PC), la carte fille de puissance et de pesée sous KiCad, et des pièces imprimées en 3D.</span><span class="en">The 7" touch interface and machine control (firmware and PC simulator), the power and weighing daughter board in KiCad, and 3D-printed parts.</span></p>
+          <h4><span class="fr">Où on en est</span><span class="en">Status</span></h4>
+          <p><span class="fr">Projet en cours, présentation finale en avril 2027.</span><span class="en">Ongoing, final presentation in April 2027.</span></p>
+          <p class="tech">ESP32-S3, <span class="fr">interface tactile</span><span class="en">touch UI</span>, KiCad, <span class="fr">impression 3D</span><span class="en">3D printing</span></p>
         </div>
-      </article>
+        <div class="gallery g3">
+          <figure class="fit"><a href="images/nectar-machine.webp"><img src="images/nectar-machine.webp" loading="lazy" width="800" height="1200" alt="Rendu de la machine Nectar avec son écran tactile"></a><figcaption><span class="fr">La machine</span><span class="en">The machine</span></figcaption></figure>
+          <figure><a href="images/nectar-ihm-accueil.webp"><img src="images/nectar-ihm-accueil.webp" loading="lazy" width="800" height="480" alt="Écran d'accueil de l'interface : carrousel des boissons"></a><figcaption><span class="fr">Écran d'accueil</span><span class="en">Home screen</span></figcaption></figure>
+          <figure><a href="images/nectar-ihm-maintenance.webp"><img src="images/nectar-ihm-maintenance.webp" loading="lazy" width="800" height="480" alt="Page de maintenance : niveau et commandes des 8 réservoirs"></a><figcaption><span class="fr">Page de maintenance des réservoirs</span><span class="en">Tank maintenance page</span></figcaption></figure>
+        </div>
+      </div>
+    </article>
 
-      <!-- 4. INL -->
-      <article class="project">
-        <div class="visual light"><img src="images/inl-installation.webp" class="contain" loading="lazy" width="695" height="528" alt="Schéma de l'installation finale du Living Lab : deux mini-PC, routeur et capteurs"></div>
-        <div class="body">
-          <h3><span class="fr">Living Lab, appartement de recherche connecté</span><span class="en">Living Lab, connected research apartment</span></h3>
-          <p class="meta"><span class="fr">Stage · Institut des Nanotechnologies de Lyon (CNRS), 2023</span><span class="en">Internship · Lyon Institute of Nanotechnology (CNRS), 2023</span></p>
-          <ul class="tags"><li>Home Assistant</li><li>Z-Wave</li><li>Zigbee / MQTT</li><li>Node-RED</li><li>Linux</li></ul>
-          <dl>
-            <dt><span class="fr">Le problème</span><span class="en">The problem</span></dt>
-            <dd><span class="fr">L'appartement sert à observer l'activité d'un occupant pour repérer une perte d'autonomie. L'ancien système mettait 2 minutes à remonter une information.</span><span class="en">The apartment is used to observe an occupant's activity and detect loss of autonomy. The old system took 2 minutes to report an event.</span></dd>
-            <dt><span class="fr">Mon rôle</span><span class="en">My role</span></dt>
-            <dd><span class="fr">Seul sur la mission : état de l'art des capteurs sans fil, choix de la plateforme, installation du réseau, de la supervision et de l'export des données.</span><span class="en">On my own: survey of wireless sensors, platform choice, setup of the network, the monitoring dashboard and data export.</span></dd>
-            <dt><span class="fr">Résultat</span><span class="en">Outcome</span></dt>
-            <dd class="result"><span class="fr">Détecteurs reconfigurés : de 1 minute à moins d'une seconde de temps de réponse, supervision en temps réel.</span><span class="en">Sensors reconfigured from 1 minute to under one second response time, real-time monitoring.</span></dd>
-          </dl>
+    <article class="project">
+      <h3><span class="fr">Instrumentation d'un appartement de recherche</span><span class="en">Instrumenting a research apartment</span></h3>
+      <p class="meta"><span class="fr">Stage, Institut des Nanotechnologies de Lyon (CNRS), 2023</span><span class="en">Internship, Lyon Institute of Nanotechnology (CNRS), 2023</span></p>
+      <div class="p-body">
+        <div class="p-text">
+          <h4><span class="fr">Le problème</span><span class="en">The problem</span></h4>
+          <p><span class="fr">Le Living Lab sert à observer l'activité d'un occupant pour repérer une perte d'autonomie. L'ancien système mettait 2 minutes à remonter une information.</span><span class="en">The Living Lab is used to observe an occupant's activity and detect loss of autonomy. The old system took 2 minutes to report an event.</span></p>
+          <h4><span class="fr">Mon rôle</span><span class="en">My role</span></h4>
+          <p><span class="fr">État de l'art des capteurs sans fil, choix de la plateforme, installation du réseau, de la supervision et de l'export des données.</span><span class="en">Survey of wireless sensors, platform choice, setup of the network, the monitoring dashboard and data export.</span></p>
+          <h4><span class="fr">Résultat</span><span class="en">Outcome</span></h4>
+          <p class="result"><span class="fr">Détecteurs reconfigurés : leur temps de réponse passe de 1 minute à moins d'une seconde, avec une supervision en temps réel.</span><span class="en">Sensors reconfigured: response time down from 1 minute to under one second, with real-time monitoring.</span></p>
+          <p class="tech">Home Assistant, Z-Wave, Zigbee, MQTT, Node-RED, Linux</p>
         </div>
-      </article>
+        <div class="gallery g3">
+          <figure class="fit"><a href="images/inl-installation.webp"><img src="images/inl-installation.webp" loading="lazy" width="695" height="528" alt="Schéma de l'installation finale : deux mini-PC, routeur et capteurs"></a><figcaption><span class="fr">Schéma de l'installation finale</span><span class="en">Final setup</span></figcaption></figure>
+          <figure><a href="images/inl-salle.webp"><img src="images/inl-salle.webp" loading="lazy" width="353" height="264" alt="Salle de travail au laboratoire"></a><figcaption><span class="fr">Au laboratoire</span><span class="en">At the lab</span></figcaption></figure>
+          <figure><a href="images/inl-poste.webp"><img src="images/inl-poste.webp" loading="lazy" width="421" height="314" alt="Poste de développement et de supervision"></a><figcaption><span class="fr">Poste de supervision</span><span class="en">Monitoring station</span></figcaption></figure>
+        </div>
+      </div>
+    </article>
 
-      <!-- 5. Brise -->
-      <article class="project">
-        <div class="visual">
-          <svg class="chart" viewBox="0 0 360 230" role="img" aria-label="Température du processeur : 101 °C avant, 85 °C stable après 32 s avec Brise">
-            <line class="grid" x1="50" y1="45" x2="340" y2="45"/>
-            <line class="grid" x1="50" y1="125" x2="340" y2="125"/>
-            <line class="axis" x1="50" y1="20" x2="50" y2="190"/>
-            <line class="axis" x1="50" y1="190" x2="340" y2="190"/>
-            <text x="44" y="49" text-anchor="end">101</text>
-            <text x="44" y="129" text-anchor="end">85</text>
-            <text x="44" y="194" text-anchor="end">°C</text>
-            <text x="50" y="208">0 s</text>
-            <text x="127" y="208" text-anchor="middle">32 s</text>
-            <text x="340" y="208" text-anchor="end">120 s</text>
-            <path class="before" d="M50 45 H340"/>
-            <path class="after" d="M50 45 C80 50 100 118 127 125 H340"/>
-            <text x="338" y="38" text-anchor="end"><tspan class="fr">sans Brise</tspan><tspan class="en">without Brise</tspan></text>
-            <text class="label-after" x="338" y="145" text-anchor="end"><tspan class="fr">avec Brise</tspan><tspan class="en">with Brise</tspan></text>
-          </svg>
+    <article class="project">
+      <h3><span class="fr">Brise, régulation thermique d'un PC portable</span><span class="en">Brise, laptop thermal control</span></h3>
+      <p class="meta"><span class="fr">Projet personnel, 2026</span><span class="en">Personal project, 2026</span></p>
+      <div class="p-body">
+        <div class="p-text">
+          <h4><span class="fr">Le problème</span><span class="en">The problem</span></h4>
+          <p><span class="fr">Mon portable montait à 101 °C sous charge, ventilateurs à fond.</span><span class="en">My laptop reached 101 °C under load, fans at full speed.</span></p>
+          <h4><span class="fr">Ce que j'ai fait</span><span class="en">What I built</span></h4>
+          <p><span class="fr">Un logiciel qui pilote directement le contrôleur des ventilateurs et la limite de température du processeur : registres retrouvés par mesure, service en arrière-plan, interface et bancs d'essai.</span><span class="en">Software that drives the fan controller and the processor's temperature limit directly: registers found by measurement, background service, user interface and test benches.</span></p>
+          <h4><span class="fr">Résultat</span><span class="en">Outcome</span></h4>
+          <p class="result"><span class="fr">De 101 à 85 °C en 32 s sous la même charge, stable ensuite.</span><span class="en">From 101 to 85 °C in 32 s under the same load, then stable.</span></p>
+          <p class="tech">Rust, egui, <span class="fr">rétro-ingénierie</span><span class="en">reverse engineering</span>, EC, SMU AMD</p>
         </div>
-        <div class="body">
-          <h3><span class="fr">Brise, régulation thermique d'un PC portable</span><span class="en">Brise, laptop thermal control</span></h3>
-          <p class="meta"><span class="fr">Projet personnel, 2026</span><span class="en">Personal project, 2026</span></p>
-          <ul class="tags"><li>Rust</li><li><span class="fr">Rétro-ingénierie</span><span class="en">Reverse engineering</span></li><li>EC / SMU AMD</li><li>egui</li></ul>
-          <dl>
-            <dt><span class="fr">Le problème</span><span class="en">The problem</span></dt>
-            <dd><span class="fr">Mon portable montait à 101 °C sous charge, ventilateurs à fond.</span><span class="en">My laptop reached 101 °C under load, fans at full speed.</span></dd>
-            <dt><span class="fr">Ce que j'ai fait</span><span class="en">What I built</span></dt>
-            <dd><span class="fr">Un logiciel qui pilote directement le contrôleur des ventilateurs et la limite de température du processeur : registres retrouvés par mesure, service en arrière-plan, interface, bancs d'essai.</span><span class="en">Software that drives the fan controller and the processor's temperature limit directly: registers found by measurement, background service, user interface, test benches.</span></dd>
-            <dt><span class="fr">Résultat</span><span class="en">Outcome</span></dt>
-            <dd class="result"><span class="fr">De 101 à 85 °C en 32 s sous la même charge, stable ensuite.</span><span class="en">From 101 to 85 °C in 32 s under the same load, then stable.</span></dd>
-          </dl>
+        <div class="gallery g3">
+          <figure><a href="images/brise-ventilateurs.webp"><img src="images/brise-ventilateurs.webp" loading="lazy" width="642" height="514" alt="Page Ventilateurs de Brise : courbe vitesse selon la température"></a><figcaption><span class="fr">Courbe des ventilateurs</span><span class="en">Fan curve</span></figcaption></figure>
+          <figure><a href="images/brise-moniteur.webp"><img src="images/brise-moniteur.webp" loading="lazy" width="642" height="514" alt="Page Moniteur de Brise : températures, puissances, fréquences"></a><figcaption><span class="fr">Moniteur</span><span class="en">Monitor</span></figcaption></figure>
+          <figure>
+            <div class="svgbox">
+              <svg class="chart" viewBox="0 0 360 200" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Température du processeur : 101 °C sans Brise, 85 °C stable après 32 s avec Brise">
+                <line class="grid" x1="50" y1="40" x2="340" y2="40"/>
+                <line class="grid" x1="50" y1="110" x2="340" y2="110"/>
+                <line class="axis" x1="50" y1="20" x2="50" y2="165"/>
+                <line class="axis" x1="50" y1="165" x2="340" y2="165"/>
+                <text x="44" y="44" text-anchor="end">101</text>
+                <text x="44" y="114" text-anchor="end">85</text>
+                <text x="44" y="169" text-anchor="end">°C</text>
+                <text x="50" y="184">0 s</text>
+                <text x="127" y="184" text-anchor="middle">32 s</text>
+                <text x="340" y="184" text-anchor="end">120 s</text>
+                <path class="before" d="M50 40 H340"/>
+                <path class="after" d="M50 40 C80 45 100 104 127 110 H340"/>
+                <text x="338" y="33" text-anchor="end"><tspan class="fr">sans Brise</tspan><tspan class="en">without Brise</tspan></text>
+                <text class="label-after" x="338" y="130" text-anchor="end"><tspan class="fr">avec Brise</tspan><tspan class="en">with Brise</tspan></text>
+              </svg>
+            </div>
+            <figcaption><span class="fr">Température du processeur sous charge</span><span class="en">CPU temperature under load</span></figcaption>
+          </figure>
         </div>
-      </article>
+      </div>
+    </article>
 
-      <!-- 6. Récupération de photos -->
-      <article class="project">
-        <div class="visual">
-          <div class="beforeafter">
-            <figure><img src="images/photo-avant.webp" loading="lazy" width="675" height="900" alt="Photo abîmée : presque toute grise"><figcaption><span class="fr">avant</span><span class="en">before</span></figcaption></figure>
-            <figure><img src="images/photo-apres.webp" loading="lazy" width="675" height="900" alt="La même photo récupérée : la tour Eiffel illuminée"><figcaption><span class="fr">après</span><span class="en">after</span></figcaption></figure>
-          </div>
+    <article class="project">
+      <h3><span class="fr">Sauver des photos d'une clé USB qui meurt</span><span class="en">Rescuing photos from a dying USB stick</span></h3>
+      <p class="meta"><span class="fr">Projet personnel, 2026</span><span class="en">Personal project, 2026</span></p>
+      <div class="p-body">
+        <div class="p-text">
+          <h4><span class="fr">Le problème</span><span class="en">The problem</span></h4>
+          <p><span class="fr">48 photos de famille illisibles : la mémoire de la clé se dégrade et renvoie des données différentes à chaque lecture.</span><span class="en">48 family photos unreadable: the stick's flash memory is decaying and returns different data on every read.</span></p>
+          <h4><span class="fr">La démarche</span><span class="en">The approach</span></h4>
+          <p><span class="fr">Des lectures répétées sans cache, puis un modèle de l'usure : un bit à 0 se lit souvent 1. Ce modèle divise les erreurs par 5 par rapport au vote majoritaire. Un décodeur JPEG écrit pour l'occasion se recale après chaque zone perdue.</span><span class="en">Repeated uncached reads, then a model of the wear: a 0 bit often reads as 1. This model cuts errors by 5 compared with majority voting. A custom JPEG decoder resynchronises after each lost area.</span></p>
+          <h4><span class="fr">Résultat</span><span class="en">Outcome</span></h4>
+          <p class="result"><span class="fr">48 photos sur 48 récupérées en pleine résolution, contre 5 au départ.</span><span class="en">48 out of 48 photos recovered at full resolution, versus 5 at the start.</span></p>
+          <p class="tech">Python, C++, JPEG, <span class="fr">statistiques</span><span class="en">statistics</span></p>
         </div>
-        <div class="body">
-          <h3><span class="fr">Sauver des photos d'une clé USB qui meurt</span><span class="en">Rescuing photos from a dying USB stick</span></h3>
-          <p class="meta"><span class="fr">Projet personnel, 2026</span><span class="en">Personal project, 2026</span></p>
-          <ul class="tags"><li>Python</li><li>C++</li><li>JPEG</li><li><span class="fr">Statistiques</span><span class="en">Statistics</span></li></ul>
-          <dl>
-            <dt><span class="fr">Le problème</span><span class="en">The problem</span></dt>
-            <dd><span class="fr">48 photos de famille illisibles : la mémoire de la clé se dégrade et renvoie des données différentes à chaque lecture.</span><span class="en">48 family photos unreadable: the stick's flash memory is decaying and returns different data on every read.</span></dd>
-            <dt><span class="fr">La démarche</span><span class="en">The approach</span></dt>
-            <dd><span class="fr">Lectures répétées sans cache, puis un modèle de l'usure : un bit à 0 se lit souvent 1. Ce modèle divise les erreurs par 5 par rapport au vote majoritaire. Un décodeur JPEG écrit pour l'occasion se recale après chaque zone perdue.</span><span class="en">Repeated uncached reads, then a model of the wear: a 0 bit often reads as 1. This model cuts errors by 5× compared with majority voting. A custom JPEG decoder resynchronises after each lost area.</span></dd>
-            <dt><span class="fr">Résultat</span><span class="en">Outcome</span></dt>
-            <dd class="result"><span class="fr">48 photos sur 48 récupérées en pleine résolution, contre 5 au départ.</span><span class="en">48 out of 48 photos recovered at full resolution, versus 5 at the start.</span></dd>
-          </dl>
+        <div class="gallery g2">
+          <figure><a href="images/photo-avant.webp"><img src="images/photo-avant.webp" loading="lazy" width="675" height="900" alt="Photo lue telle quelle sur la clé : presque toute grise"></a><figcaption><span class="fr">Lue telle quelle sur la clé</span><span class="en">As read from the stick</span></figcaption></figure>
+          <figure><a href="images/photo-apres.webp"><img src="images/photo-apres.webp" loading="lazy" width="675" height="900" alt="La même photo récupérée : la tour Eiffel illuminée"></a><figcaption><span class="fr">Après récupération</span><span class="en">After recovery</span></figcaption></figure>
         </div>
-      </article>
+      </div>
+    </article>
 
-      <!-- 7. Clip -->
-      <article class="project">
-        <div class="visual light"><img src="images/clip-ferme.webp" class="contain" loading="lazy" width="1100" height="1000" alt="Rendu 3D du clip à câble fermé"></div>
-        <div class="body">
-          <h3><span class="fr">Clip à câble qui s'ouvre d'une main</span><span class="en">One-handed cable clip</span></h3>
-          <p class="meta"><span class="fr">Projet personnel, impression 3D, 2026</span><span class="en">Personal project, 3D printing, 2026</span></p>
-          <ul class="tags"><li>Python</li><li>trimesh / shapely</li><li>PETG</li><li><span class="fr">Conception paramétrique</span><span class="en">Parametric design</span></li></ul>
-          <dl>
-            <dt><span class="fr">Le problème</span><span class="en">The problem</span></dt>
-            <dd><span class="fr">Treize versions dessinées à la main : les bras du clip étaient trop souples pour tenir un verrou fermé.</span><span class="en">Thirteen hand-drawn versions: the clip's arms were too flexible to hold a latch closed.</span></dd>
-            <dt><span class="fr">Ce que j'ai fait</span><span class="en">What I built</span></dt>
-            <dd><span class="fr">Un verrou indépendant des bras, et une géométrie générée par script avec ses vérifications automatiques : pièce d'un seul tenant, étanchéité du maillage, effort sur la butée, G-code relu.</span><span class="en">A latch independent of the arms, and a script-generated geometry with automatic checks: one-piece part, watertight mesh, stop load, G-code verified.</span></dd>
-          </dl>
+    <article class="project">
+      <h3><span class="fr">Clip à câble qui s'ouvre d'une main</span><span class="en">One-handed cable clip</span></h3>
+      <p class="meta"><span class="fr">Projet personnel, impression 3D, 2026</span><span class="en">Personal project, 3D printing, 2026</span></p>
+      <div class="p-body">
+        <div class="p-text">
+          <h4><span class="fr">Le problème</span><span class="en">The problem</span></h4>
+          <p><span class="fr">Treize versions dessinées à la main : les bras du clip étaient trop souples pour tenir un verrou fermé.</span><span class="en">Thirteen hand-drawn versions: the clip's arms were too flexible to hold a latch closed.</span></p>
+          <h4><span class="fr">Ce que j'ai fait</span><span class="en">What I built</span></h4>
+          <p><span class="fr">Un verrou indépendant des bras, et une géométrie générée par script avec ses vérifications automatiques : pièce d'un seul tenant, maillage étanche, effort sur la butée, G-code relu.</span><span class="en">A latch independent of the arms, and a script-generated geometry with automatic checks: one-piece part, watertight mesh, load on the stop, G-code verified.</span></p>
+          <p class="tech">Python, trimesh, shapely, PETG</p>
         </div>
-      </article>
-
-      <!-- 8. Radar Pluie -->
-      <article class="project">
-        <div class="visual">
-          <svg class="chart" viewBox="0 0 240 240" role="img" aria-label="Montre ronde affichant un radar de pluie autour de la position">
-            <circle cx="120" cy="120" r="104" fill="#22262b"/>
-            <circle cx="120" cy="120" r="96" fill="#0d1a14"/>
-            <path d="M60 80 q30 -25 60 -5 q25 15 10 40 q-20 25 -50 10 q-30 -15 -20 -45z" fill="#2f9e5b" opacity=".75"/>
-            <path d="M85 85 q20 -10 35 5 q10 15 -5 25 q-20 8 -30 -10z" fill="#e8c547" opacity=".85"/>
-            <path d="M98 92 q10 -3 13 7 q0 9 -10 9 q-8 -6 -3 -16z" fill="#e0533d"/>
-            <path d="M150 150 q20 -10 32 8 q5 20 -18 22 q-20 -5 -14 -30z" fill="#2f9e5b" opacity=".6"/>
-            <circle cx="120" cy="120" r="35" fill="none" stroke="#ffffff" stroke-opacity=".25"/>
-            <circle cx="120" cy="120" r="70" fill="none" stroke="#ffffff" stroke-opacity=".18"/>
-            <circle cx="120" cy="120" r="5" fill="#ffffff"/>
-            <text x="120" y="200" text-anchor="middle">-20 min</text>
-          </svg>
+        <div class="gallery g3">
+          <figure class="fit"><a href="images/clip-ferme.webp"><img src="images/clip-ferme.webp" loading="lazy" width="1100" height="1000" alt="Rendu 3D du clip fermé sur un câble"></a><figcaption><span class="fr">Fermé sur le câble</span><span class="en">Closed on the cable</span></figcaption></figure>
+          <figure class="fit"><a href="images/clip-a-imprimer.webp"><img src="images/clip-a-imprimer.webp" loading="lazy" width="1100" height="1000" alt="Rendu 3D du clip ouvert, à plat pour l'impression"></a><figcaption><span class="fr">À plat pour l'impression</span><span class="en">Laid flat for printing</span></figcaption></figure>
+          <figure class="fit"><a href="images/clip-fonctionnement.webp"><img src="images/clip-fonctionnement.webp" loading="lazy" width="1200" height="671" alt="Les trois étapes de fermeture du clip"></a><figcaption><span class="fr">Fermeture en trois gestes</span><span class="en">Closing in three steps</span></figcaption></figure>
         </div>
-        <div class="body">
-          <h3><span class="fr">Radar Pluie, appli pour montre Garmin</span><span class="en">Rain Radar, Garmin watch app</span></h3>
-          <p class="meta"><span class="fr">Projet personnel, 2026</span><span class="en">Personal project, 2026</span></p>
-          <ul class="tags"><li>Monkey C</li><li>Connect IQ</li><li>API REST</li><li>GPS</li></ul>
-          <dl>
-            <dt><span class="fr">Le besoin</span><span class="en">The need</span></dt>
-            <dd><span class="fr">Voir d'un coup d'œil, depuis le poignet, si la pluie arrive.</span><span class="en">See at a glance, from the wrist, whether rain is coming.</span></dd>
-            <dt><span class="fr">Ce que j'ai fait</span><span class="en">What I built</span></dt>
-            <dd><span class="fr">Une appli pour Garmin Venu 3 : le radar de pluie centré sur la position de la montre, animé sur environ une heure, avec zoom, déplacement au doigt et image par image, dans les limites de mémoire et de réseau de la montre.</span><span class="en">A Garmin Venu 3 app: the rain radar centred on the watch's position, animated over about an hour, with zoom, finger panning and frame-by-frame stepping, within the watch's memory and network limits.</span></dd>
-          </dl>
+      </div>
+    </article>
+
+    <article class="project">
+      <h3><span class="fr">Radar de pluie pour montre Garmin</span><span class="en">Rain radar for a Garmin watch</span></h3>
+      <p class="meta"><span class="fr">Projet personnel, 2026</span><span class="en">Personal project, 2026</span></p>
+      <div class="p-body">
+        <div class="p-text">
+          <h4><span class="fr">Le besoin</span><span class="en">The need</span></h4>
+          <p><span class="fr">Voir d'un coup d'œil, depuis le poignet, si la pluie arrive.</span><span class="en">See at a glance, from the wrist, whether rain is coming.</span></p>
+          <h4><span class="fr">Ce que j'ai fait</span><span class="en">What I built</span></h4>
+          <p><span class="fr">Une appli pour Garmin Venu 3 : le radar de pluie centré sur la position de la montre, animé sur environ une heure, avec zoom, déplacement au doigt et image par image, dans les limites de mémoire et de réseau de la montre.</span><span class="en">A Garmin Venu 3 app: the rain radar centred on the watch's position, animated over about an hour, with zoom, finger panning and frame-by-frame stepping, within the watch's memory and network limits.</span></p>
+          <p class="tech">Monkey C, Connect IQ, API REST, GPS</p>
         </div>
-      </article>
-
-      <!-- 9. Linked By Fire -->
-      <article class="project">
-        <div class="visual light"><img src="images/lbf-casque.webp" class="contain" loading="lazy" width="583" height="634" alt="Modèle 3D du casque de pompier connecté"></div>
-        <div class="body">
-          <h3>Linked By Fire</h3>
-          <p class="meta"><span class="fr">International Week ISTP, en anglais, 2026</span><span class="en">ISTP International Week, in English, 2026</span></p>
-          <ul class="tags"><li><span class="fr">Design 3D</span><span class="en">3D design</span></li><li>IoT</li><li>UWB</li><li><span class="fr">Réalité augmentée</span><span class="en">Augmented reality</span></li></ul>
-          <dl>
-            <dt><span class="fr">Le sujet</span><span class="en">The brief</span></dt>
-            <dd><span class="fr">Une tenue et un casque connectés pour les pompiers du Texas : position de chaque pompier, constantes vitales, alertes et vue en réalité augmentée dans le masque, de l'équipe jusqu'aux casernes.</span><span class="en">A connected suit and helmet for Texas firefighters: each firefighter's position, vital signs, alerts and an augmented-reality view in the mask, from the crew up to the fire stations.</span></dd>
-            <dt><span class="fr">Mon rôle</span><span class="en">My role</span></dt>
-            <dd><span class="fr">Responsable du design 3D et de la cohérence des choix technologiques entre les différentes briques de la solution.</span><span class="en">Lead for 3D design and for keeping the technology choices consistent across the building blocks of the solution.</span></dd>
-          </dl>
+        <div class="gallery g2">
+          <figure><a href="images/garmin-radar-1.webp"><img src="images/garmin-radar-1.webp" loading="lazy" width="900" height="900" alt="La montre affiche le radar de pluie avec des anneaux de 50 et 100 km"></a><figcaption><span class="fr">Radar autour de la position</span><span class="en">Radar around the position</span></figcaption></figure>
+          <figure><a href="images/garmin-radar-2.webp"><img src="images/garmin-radar-2.webp" loading="lazy" width="900" height="900" alt="La montre affiche « Pas de pluie d'ici 2 h »"></a><figcaption><span class="fr">« Pas de pluie d'ici 2 h »</span><span class="en">"No rain within 2 h"</span></figcaption></figure>
         </div>
-      </article>
+      </div>
+    </article>
 
-    </div>
+    <article class="project">
+      <h3><span class="fr">Linked By Fire, équipement connecté pour pompiers</span><span class="en">Linked By Fire, connected firefighter gear</span></h3>
+      <p class="meta"><span class="fr">International Week ISTP, en anglais, 2026</span><span class="en">ISTP International Week, in English, 2026</span></p>
+      <div class="p-body">
+        <div class="p-text">
+          <h4><span class="fr">Le sujet</span><span class="en">The brief</span></h4>
+          <p><span class="fr">Une tenue et un casque connectés pour les pompiers du Texas : position de chaque pompier, constantes vitales, alertes et vue en réalité augmentée dans le masque, de l'équipe jusqu'aux casernes.</span><span class="en">A connected suit and helmet for Texas firefighters: each firefighter's position, vital signs, alerts and an augmented-reality view in the mask, from the crew up to the fire stations.</span></p>
+          <h4><span class="fr">Mon rôle</span><span class="en">My role</span></h4>
+          <p><span class="fr">Responsable du design 3D et de la cohérence des choix technologiques entre les briques de la solution.</span><span class="en">Lead for 3D design and for keeping the technology choices consistent across the building blocks of the solution.</span></p>
+          <p class="tech"><span class="fr">Modélisation 3D</span><span class="en">3D modelling</span>, IoT, UWB, <span class="fr">réalité augmentée</span><span class="en">augmented reality</span></p>
+        </div>
+        <div class="gallery g3">
+          <figure class="fit"><a href="images/lbf-casque.webp"><img src="images/lbf-casque.webp" loading="lazy" width="583" height="634" alt="Modèle 3D du casque connecté avec caméra thermique"></a><figcaption><span class="fr">Le casque</span><span class="en">The helmet</span></figcaption></figure>
+          <figure class="fit"><a href="images/lbf-manche.webp"><img src="images/lbf-manche.webp" loading="lazy" width="536" height="559" alt="Module de manche à cinq boutons"></a><figcaption><span class="fr">Module de manche</span><span class="en">Sleeve module</span></figcaption></figure>
+          <figure class="fit"><a href="images/lbf-veste.webp"><img src="images/lbf-veste.webp" loading="lazy" width="552" height="559" alt="Veste avec capteurs de constantes vitales"></a><figcaption><span class="fr">La veste</span><span class="en">The jacket</span></figcaption></figure>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
 
-    <h2 style="margin-top:3.5rem"><span class="fr">Autres projets</span><span class="en">Other projects</span></h2>
-    <ul class="others">
-      <li><strong><span class="fr">Serre connectée</span><span class="en">Connected greenhouse</span></strong><span class="meta">SAE BUT3 · 2024</span><span class="fr">Projet d'équipe sur M5Stack. Ma part : le module batterie qui fournit le 5 V et le 15 V du système.</span><span class="en">Team project on M5Stack. My part: the battery module supplying the system's 5 V and 15 V.</span></li>
-      <li><strong><span class="fr">Nœud capteur LoRaWAN</span><span class="en">LoRaWAN sensor node</span></strong><span class="meta">Mines Saint-Étienne · 2025</span><span class="fr">STM32L432, capteurs de qualité de l'air, The Things Network et tableau de bord Datacake.</span><span class="en">STM32L432, air-quality sensors, The Things Network and a Datacake dashboard.</span></li>
-      <li><strong><span class="fr">Historique de mesures</span><span class="en">Sensor history web app</span></strong><span class="meta">SAE BUT3 · 2024</span><span class="fr">Application web PHP / SQL qui trace l'historique des capteurs d'un bâtiment.</span><span class="en">PHP / SQL web app plotting the history of a building's sensors.</span></li>
-      <li><strong>CNC</strong><span class="meta"><span class="fr">Projet annuel BUT · 2022 – 2023</span><span class="en">BUT annual project · 2022 – 2023</span></span><span class="fr">Partie électronique et intégration système d'une fraiseuse à commande numérique.</span><span class="en">Electronics and system integration of a CNC milling machine.</span></li>
+<section class="section" id="autres">
+  <div class="wrap">
+    <h2><span class="fr">Autres projets</span><span class="en">Other projects</span></h2>
+    <ul class="rows">
+      <li><span class="when">2024</span><div><h3><span class="fr">Serre connectée</span><span class="en">Connected greenhouse</span></h3><p><span class="fr">Projet d'équipe sur M5Stack (SAE BUT3). Ma part : le module batterie qui fournit le 5 V et le 15 V du système.</span><span class="en">Team project on M5Stack. My part: the battery module supplying the system's 5 V and 15 V.</span></p></div></li>
+      <li><span class="when">2025</span><div><h3><span class="fr">Nœud capteur LoRaWAN</span><span class="en">LoRaWAN sensor node</span></h3><p><span class="fr">STM32L432, capteurs de qualité de l'air, The Things Network et tableau de bord Datacake.</span><span class="en">STM32L432, air-quality sensors, The Things Network and a Datacake dashboard.</span></p></div></li>
+      <li><span class="when">2024</span><div><h3><span class="fr">Historique de mesures de capteurs</span><span class="en">Sensor history web app</span></h3><p><span class="fr">Application web PHP et SQL qui trace l'historique des capteurs d'un bâtiment (SAE BUT3).</span><span class="en">PHP and SQL web app plotting the history of a building's sensors.</span></p></div></li>
+      <li><span class="when">2022 – 2023</span><div><h3>CNC</h3><p><span class="fr">Projet annuel de BUT : partie électronique et intégration système d'une fraiseuse à commande numérique.</span><span class="en">BUT annual project: electronics and system integration of a CNC milling machine.</span></p></div></li>
     </ul>
   </div>
 </section>
 
-<section id="recommandation">
+<section class="section" id="recommandation">
   <div class="wrap">
-    <blockquote>
+    <h2><span class="fr">Recommandation</span><span class="en">Recommendation</span></h2>
+    <blockquote class="quote">
       <p class="fr">« En tant que référent électronique au sein de l'équipe Innovation, Pierre a su apporter ses compétences techniques, son envie de faire avancer les projets, et plus largement sa créativité et sa capacité à identifier des leviers pour solutionner les problématiques rencontrées en cours du développement. »</p>
-      <p class="en">“As the electronics lead in the Innovation team, Pierre brought his technical skills, his drive to move projects forward, and more broadly his creativity and his ability to find levers to solve the problems met during development.” <em>(translated from French)</em></p>
+      <p class="en">“As the electronics lead in the Innovation team, Pierre brought his technical skills, his drive to move projects forward, and more broadly his creativity and his ability to find levers to solve the problems met during development.” (translated from French)</p>
       <footer>Florent Anon, <span class="fr">responsable du pôle Innovation, Coris Innovation</span><span class="en">Head of Innovation, Coris Innovation</span></footer>
     </blockquote>
   </div>
 </section>
 
-<section id="parcours">
+<section class="section" id="parcours">
   <div class="wrap">
     <h2><span class="fr">Parcours</span><span class="en">Background</span></h2>
-    <ol class="timeline">
-      <li><span class="when">2024 – 2027</span>
-        <h3><span class="fr">Ingénieur des Mines de Saint-Étienne (ISTP), électronique et systèmes embarqués</span><span class="en">Engineering degree, Mines Saint-Étienne (ISTP), electronics and embedded systems</span></h3>
-        <p><span class="fr">En alternance chez Sodimas, ingénieur électronique.</span><span class="en">Work-study as an electronics engineer at Sodimas.</span></p></li>
-      <li><span class="when">2021 – 2024</span>
-        <h3><span class="fr">BUT GEII, électronique et systèmes embarqués, IUT Lyon 1</span><span class="en">Bachelor of Technology in Electrical Engineering (BUT GEII), IUT Lyon 1</span></h3>
-        <p><span class="fr">Stage à l'INL (2023), alternance chez Coris Innovation (2023 – 2024), vice-président du BDE GEII (2022 – 2023).</span><span class="en">Internship at INL (2023), apprenticeship at Coris Innovation (2023 – 2024), vice-president of the student union (2022 – 2023).</span></p></li>
-      <li><span class="when">2021</span>
-        <h3><span class="fr">Baccalauréat STI2D, innovation technologique</span><span class="en">French baccalaureate in engineering sciences (STI2D)</span></h3>
-        <p>Lycée Saint-Denis, Annonay</p></li>
-    </ol>
+    <ul class="rows">
+      <li><span class="when">2024 – 2027</span><div><h3><span class="fr">Ingénieur des Mines de Saint-Étienne (ISTP), électronique et systèmes embarqués</span><span class="en">Engineering degree, Mines Saint-Étienne (ISTP), electronics and embedded systems</span></h3><p><span class="fr">En alternance chez Sodimas, ingénieur électronique.</span><span class="en">Work-study as an electronics engineer at Sodimas.</span></p></div></li>
+      <li><span class="when">2021 – 2024</span><div><h3><span class="fr">BUT GEII, électronique et systèmes embarqués, IUT Lyon 1</span><span class="en">Bachelor of Technology in Electrical Engineering (BUT GEII), IUT Lyon 1</span></h3><p><span class="fr">Stage à l'INL en 2023, alternance chez Coris Innovation en 2023 – 2024, vice-président du BDE GEII en 2022 – 2023.</span><span class="en">Internship at INL in 2023, apprenticeship at Coris Innovation in 2023 – 2024, vice-president of the student union in 2022 – 2023.</span></p></div></li>
+      <li><span class="when">2021</span><div><h3><span class="fr">Baccalauréat STI2D, innovation technologique</span><span class="en">French baccalaureate in engineering sciences (STI2D)</span></h3><p>Lycée Saint-Denis, Annonay</p></div></li>
+    </ul>
   </div>
 </section>
 
-<section id="competences">
+<section class="section" id="competences">
   <div class="wrap">
     <h2><span class="fr">Compétences</span><span class="en">Skills</span></h2>
-    <div class="skills">
-      <div><h3><span class="fr">Embarqué</span><span class="en">Embedded</span></h3><p>C, FreeRTOS, ESP32 / ESP32-S3, nRF52, STM32, ESP-NOW, BLE, LoRaWAN, Z-Wave, Zigbee</p></div>
-      <div><h3><span class="fr">Électronique</span><span class="en">Electronics</span></h3><p><span class="fr">KiCad (cartes multicouches), EasyEDA, alimentations, bancs de test, oscilloscope</span><span class="en">KiCad (multilayer boards), EasyEDA, power supplies, test benches, oscilloscope</span></p></div>
-      <div><h3><span class="fr">Logiciel</span><span class="en">Software</span></h3><p>Python, Rust, SQL, Monkey C, Git, Linux, Home Assistant</p></div>
-      <div><h3><span class="fr">Mécanique et 3D</span><span class="en">Mechanics and 3D</span></h3><p><span class="fr">Impression 3D (Bambu Studio), SolidWorks, Blender</span><span class="en">3D printing (Bambu Studio), SolidWorks, Blender</span></p></div>
-      <div><h3><span class="fr">Langues</span><span class="en">Languages</span></h3><p><span class="fr">Français (langue maternelle), anglais C1, espagnol B2</span><span class="en">French (native), English C1, Spanish B2</span></p></div>
-    </div>
+    <ul class="rows">
+      <li><span class="when"><span class="fr">Embarqué</span><span class="en">Embedded</span></span><p>C, FreeRTOS, ESP32 et ESP32-S3, nRF52, STM32, ESP-NOW, BLE, LoRaWAN, Z-Wave, Zigbee</p></li>
+      <li><span class="when"><span class="fr">Électronique</span><span class="en">Electronics</span></span><p><span class="fr">KiCad (cartes multicouches), EasyEDA, alimentations, bancs de test, oscilloscope</span><span class="en">KiCad (multilayer boards), EasyEDA, power supplies, test benches, oscilloscope</span></p></li>
+      <li><span class="when"><span class="fr">Logiciel</span><span class="en">Software</span></span><p>Python, Rust, SQL, Monkey C, Git, Linux, Home Assistant</p></li>
+      <li><span class="when"><span class="fr">Mécanique et 3D</span><span class="en">Mechanics and 3D</span></span><p><span class="fr">Impression 3D (Bambu Studio), SolidWorks, Blender</span><span class="en">3D printing (Bambu Studio), SolidWorks, Blender</span></p></li>
+      <li><span class="when"><span class="fr">Langues</span><span class="en">Languages</span></span><p><span class="fr">Français (langue maternelle), anglais C1, espagnol B2</span><span class="en">French (native), English C1, Spanish B2</span></p></li>
+    </ul>
   </div>
 </section>
 
-<section id="contact" class="contact">
+<section class="section contact" id="contact">
   <div class="wrap">
     <h2>Contact</h2>
-    <p class="fr">Un stage, une question sur un projet ? Écrivez-moi.</p>
-    <p class="en">An internship offer or a question about a project? Drop me a line.</p>
-    <div class="buttons">
-      <a class="btn main" href="mailto:praom.pierre@gmail.com">praom.pierre@gmail.com</a>
-    </div>
+    <p><span class="fr">Un stage à proposer, une question sur un projet : écrivez-moi à <a href="mailto:praom.pierre@gmail.com">praom.pierre@gmail.com</a>.</span><span class="en">An internship to offer or a question about a project: write to me at <a href="mailto:praom.pierre@gmail.com">praom.pierre@gmail.com</a>.</span></p>
   </div>
 </section>
 
@@ -317,7 +313,7 @@
     function apply(lang) {
       root.dataset.lang = lang;
       root.lang = lang;
-      button.textContent = lang === 'fr' ? 'EN' : 'FR';
+      button.textContent = lang === 'fr' ? 'English' : 'Français';
     }
     var saved = null;
     try { saved = localStorage.getItem('lang'); } catch (e) {}
