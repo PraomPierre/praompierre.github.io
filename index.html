@@ -17,6 +17,7 @@
 <meta name="theme-color" content="#0e1319">
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e1319'/%3E%3Ctext x='16' y='21.5' font-family='sans-serif' font-size='14' font-weight='700' fill='%238cc9c4' text-anchor='middle'%3EPP%3C/text%3E%3C/svg%3E">
 </head>
@@ -92,7 +93,7 @@
           <h4><span class="fr">Mon rôle</span><span class="en">My role</span></h4>
           <p><span class="fr">Reprise de la V1 d'un prédécesseur pour en faire la V2 : schéma et PCB sous EasyEDA, firmware du nRF52840 (détection de mouvement par IMU, GPS, GPRS, Bluetooth vers l'appli), alarme et électroaimant de déverrouillage pilotés par MOSFET, coupure de l'alimentation des modules en veille profonde.</span><span class="en">Took over a predecessor's V1 and turned it into the V2: schematic and PCB in EasyEDA, nRF52840 firmware (IMU motion detection, GPS, GPRS, Bluetooth to the app), MOSFET-driven siren and unlocking electromagnet, module power cut-off in deep sleep.</span></p>
           <h4><span class="fr">Résultat</span><span class="en">Outcome</span></h4>
-          <p><span class="fr">Détection, localisation et alarme validées, et V2 testée pendant la saison de ski par des consultants volontaires. Autonomie mesurée : 24 h en veille alarme active, loin des 7 jours visés. J'en ai trouvé la cause, la gestion de batterie intégrée au module, à reprendre en externe sur la version suivante.</span><span class="en">Detection, tracking and alarm validated, and the V2 tested during the ski season by volunteer consultants. Measured battery life: 24 h on standby with the alarm armed, far from the 7-day target. I traced it to the module's built-in battery management, to be moved to an external circuit in the next version.</span></p>
+          <p><span class="fr">Détection, localisation et alarme validées, et V2 testée pendant la saison de ski par des consultants volontaires. Autonomie mesurée : <span class="fig">24 h</span> en veille alarme active, loin des <span class="fig">7 jours</span> visés. J'en ai trouvé la cause, la gestion de batterie intégrée au module, à reprendre en externe sur la version suivante.</span><span class="en">Detection, tracking and alarm validated, and the V2 tested during the ski season by volunteer consultants. Measured battery life: <span class="fig">24 h</span> on standby with the alarm armed, far from the <span class="fig">7-day</span> target. I traced it to the module's built-in battery management, to be moved to an external circuit in the next version.</span></p>
           <p class="tech">nRF52840, C, BLE, IMU, GPS, GPRS, EasyEDA</p>
         </div>
         <div class="gallery g4">
@@ -158,7 +159,7 @@
           <h4><span class="fr">Mon rôle</span><span class="en">My role</span></h4>
           <p><span class="fr">État de l'art des capteurs sans fil, choix de la plateforme, installation du réseau, de la supervision et de l'export des données.</span><span class="en">Survey of wireless sensors, platform choice, setup of the network, the monitoring dashboard and data export.</span></p>
           <h4><span class="fr">Résultat</span><span class="en">Outcome</span></h4>
-          <p class="result"><span class="fr">Détecteurs de mouvement reconfigurés : leur temps de réponse passe de 1 minute à moins d'une seconde, avec une supervision en temps réel.</span><span class="en">Motion sensors reconfigured: response time down from 1 minute to under one second, with real-time monitoring.</span></p>
+          <p class="result"><span class="fr">Détecteurs de mouvement reconfigurés : leur temps de réponse passe de <span class="fig">1 min</span> à <span class="fig">moins de 1 s</span>, avec une supervision en temps réel.</span><span class="en">Motion sensors reconfigured: response time down from <span class="fig">1 min</span> to <span class="fig">under 1 s</span>, with real-time monitoring.</span></p>
           <p class="tech">Home Assistant, Z-Wave, Zigbee, MQTT, Node-RED, Linux</p>
         </div>
         <div class="gallery g3">
@@ -180,8 +181,8 @@
           <p><span class="fr">Il pilote directement le contrôleur des ventilateurs et la limite de température du processeur : registres retrouvés par mesure, service en arrière-plan, interface.</span><span class="en">It drives the fan controller and the processor's temperature limit directly: registers found by measurement, background service, user interface.</span></p>
           <p><span class="fr">Il garde aussi la mémoire des performances du PC : des bancs d'essai lancés depuis l'interface mesurent la température à charge fixe, et chaque mesure s'ajoute à un graphique. Si la même charge chauffe davantage qu'avant, le refroidissement se dégrade et il est temps de nettoyer.</span><span class="en">It also keeps a record of the laptop's performance: test benches started from the interface measure the temperature under a fixed load, and each run is added to a chart. When the same load runs hotter than before, cooling is degrading and it is time to clean.</span></p>
           <h4><span class="fr">Résultat</span><span class="en">Outcome</span></h4>
-          <p class="result"><span class="fr">De 101 à 85 °C en 32 s sous la même charge, stable ensuite.</span><span class="en">From 101 to 85 °C in 32 s under the same load, then stable.</span></p>
-          <p class="result"><span class="fr">Après un nettoyage (poussière et pâte thermique refaite), le même banc donne 12 à 21 °C de moins à chaque palier de puissance.</span><span class="en">After a cleaning (dust removed, thermal paste redone), the same bench runs 12 to 21 °C cooler at every power step.</span></p>
+          <p class="result"><span class="fr">De <span class="fig">101</span> à <span class="fig">85 °C</span> en <span class="fig">32 s</span> sous la même charge, stable ensuite.</span><span class="en">From <span class="fig">101</span> to <span class="fig">85 °C</span> in <span class="fig">32 s</span> under the same load, then stable.</span></p>
+          <p class="result"><span class="fr">Après un nettoyage (poussière et pâte thermique refaite), le même banc donne <span class="fig">12 à 21 °C</span> de moins à chaque palier de puissance.</span><span class="en">After a cleaning (dust removed, thermal paste redone), the same bench runs <span class="fig">12 to 21 °C</span> cooler at every power step.</span></p>
           <p class="tech">Rust, egui, <span class="fr">rétro-ingénierie</span><span class="en">reverse engineering</span>, EC, SMU AMD</p>
         </div>
         <div class="gallery g4">
@@ -223,7 +224,7 @@
           <h4><span class="fr">La démarche</span><span class="en">The approach</span></h4>
           <p><span class="fr">Des lectures répétées sans cache, puis un modèle de l'usure : un bit à 0 se lit souvent 1. Ce modèle divise les erreurs par 5 par rapport au vote majoritaire. Un décodeur JPEG écrit pour l'occasion se recale après chaque zone perdue.</span><span class="en">Repeated uncached reads, then a model of the wear: a 0 bit often reads as 1. This model cuts errors by 5 compared with majority voting. A custom JPEG decoder resynchronises after each lost area.</span></p>
           <h4><span class="fr">Résultat</span><span class="en">Outcome</span></h4>
-          <p class="result"><span class="fr">48 photos sur 48 récupérées en pleine résolution, contre 5 au départ.</span><span class="en">48 out of 48 photos recovered at full resolution, versus 5 at the start.</span></p>
+          <p class="result"><span class="fr"><span class="fig">48 / 48</span> photos récupérées en pleine résolution, contre <span class="fig">5</span> au départ.</span><span class="en"><span class="fig">48 / 48</span> photos recovered at full resolution, versus <span class="fig">5</span> at the start.</span></p>
           <p class="tech">Python, C++, JPEG, <span class="fr">statistiques</span><span class="en">statistics</span></p>
         </div>
         <div class="gallery g2">
