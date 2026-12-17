@@ -158,3 +158,45 @@ nav a:hover { color: var(--title); }
 .contact p { max-width: 40rem; }
 .contact .cv { margin-top: 1.5rem; }
 footer.site { margin-top: 4rem; padding: 2rem 0; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
+
+/* Visionneuse photo : plein écran sombre, photo au centre, flèches sur les côtés, vignettes dessous */
+html.viewer-open { overflow: hidden; }
+.viewer {
+  width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; border: 0; padding: 0;
+  background: rgba(6, 9, 13, .97); color: var(--text);
+  flex-direction: column; align-items: center; justify-content: center; gap: 1rem;
+}
+.viewer[open] { display: flex; }
+.viewer::backdrop { background: transparent; }
+.v-close {
+  position: absolute; top: 1rem; right: 1.25rem;
+  background: none; border: 1px solid var(--line); color: var(--text); border-radius: 8px;
+  font: inherit; font-size: .95rem; padding: .45rem 1rem; cursor: pointer;
+}
+.v-close:hover { border-color: var(--accent); }
+.v-stage { display: flex; align-items: center; justify-content: center; gap: 1.5rem; width: 100%; padding: 0 1.5rem; min-height: 0; }
+.v-img { max-width: min(1100px, calc(100vw - 10rem)); max-height: calc(100vh - 13rem); object-fit: contain; border-radius: 6px; }
+.v-nav {
+  flex: none; width: 52px; height: 52px; border-radius: 50%; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(21, 28, 37, .9); border: 1px solid var(--line); color: var(--title);
+}
+.v-nav:hover { border-color: var(--accent); }
+.v-nav[hidden], .v-thumbs[hidden] { display: none; }
+.v-cap { color: var(--muted); font-size: .95rem; text-align: center; padding: 0 1rem; }
+.v-count { color: var(--title); font-variant-numeric: tabular-nums; margin-right: .75rem; }
+.v-count:empty { margin: 0; }
+.v-thumbs { display: flex; gap: .6rem; justify-content: center; flex-wrap: wrap; padding: 0 1rem; }
+.v-thumb {
+  width: 88px; height: 66px; padding: 0; cursor: pointer; overflow: hidden;
+  background: var(--panel); border: 2px solid transparent; border-radius: 8px;
+}
+.v-thumb img { width: 100%; height: 100%; object-fit: contain; }
+.v-thumb:hover { border-color: var(--muted); }
+.v-thumb[aria-current="true"] { border-color: var(--accent); }
+@media (max-width: 600px) {
+  .v-stage { gap: .5rem; padding: 0 .5rem; }
+  .v-img { max-width: calc(100vw - 7.5rem); max-height: calc(100vh - 12rem); }
+  .v-nav { width: 44px; height: 44px; }
+  .v-thumb { width: 60px; height: 46px; }
+}

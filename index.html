@@ -206,9 +206,9 @@
             </div>
             <figcaption><span class="fr">Température du processeur sous charge</span><span class="en">CPU temperature under load</span></figcaption>
           </figure>
-          <figure><a href="images/brise-banc.webp"><img src="images/brise-banc.webp" loading="lazy" width="1056" height="840" alt="Page Banc de Brise : historique des bancs d'essai, mesures du PC encrassé et après nettoyage"></a><figcaption><span class="fr">Historique des bancs</span><span class="en">Bench history</span></figcaption></figure>
-          <figure class="fit"><a href="images/brise-ventilateurs.webp"><img src="images/brise-ventilateurs.webp" loading="lazy" width="646" height="888" alt="Carte Ventilateurs de Brise : vitesse selon la température du processeur"></a><figcaption><span class="fr">Ventilateurs</span><span class="en">Fans</span></figcaption></figure>
-          <figure><a href="images/brise-moniteur.webp"><img src="images/brise-moniteur.webp" loading="lazy" width="1056" height="786" alt="Page Moniteur de Brise : températures, puissances, fréquences, charge et batterie"></a><figcaption><span class="fr">Moniteur</span><span class="en">Monitor</span></figcaption></figure>
+          <figure><a href="images/brise-banc-v2.webp"><img src="images/brise-banc-v2.webp" loading="lazy" width="1056" height="840" alt="Page Banc de Brise : historique des bancs d'essai, mesures du PC encrassé et après nettoyage"></a><figcaption><span class="fr">Historique des bancs</span><span class="en">Bench history</span></figcaption></figure>
+          <figure class="fit"><a href="images/brise-ventilateurs-v2.webp"><img src="images/brise-ventilateurs-v2.webp" loading="lazy" width="646" height="888" alt="Carte Ventilateurs de Brise : vitesse selon la température du processeur"></a><figcaption><span class="fr">Ventilateurs</span><span class="en">Fans</span></figcaption></figure>
+          <figure><a href="images/brise-moniteur-v2.webp"><img src="images/brise-moniteur-v2.webp" loading="lazy" width="1056" height="786" alt="Page Moniteur de Brise : températures, puissances, fréquences, charge et batterie"></a><figcaption><span class="fr">Moniteur</span><span class="en">Monitor</span></figcaption></figure>
         </div>
       </div>
     </article>
@@ -315,6 +315,100 @@
 <footer class="site">
   <div class="wrap">© 2026 Pierre Praom</div>
 </footer>
+
+<dialog class="viewer" id="viewer">
+  <button class="v-close" type="button"><span class="fr">Fermer</span><span class="en">Close</span></button>
+  <div class="v-stage">
+    <button class="v-nav v-prev" type="button"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4l-6 6 6 6"/></svg></button>
+    <img class="v-img" src="data:," alt="">
+    <button class="v-nav v-next" type="button"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 4l6 6-6 6"/></svg></button>
+  </div>
+  <p class="v-cap"><span class="v-count"></span><span class="v-text"></span></p>
+  <div class="v-thumbs"></div>
+</dialog>
+
+<script>
+  // Visionneuse : un clic sur une photo d'une galerie l'ouvre en grand. Flèches, vignettes et
+  // flèches du clavier pour naviguer ; Échap, le bouton Fermer ou un clic à côté pour fermer.
+  // Sans JavaScript, les liens ouvrent toujours l'image seule.
+  (function () {
+    var viewer = document.getElementById('viewer');
+    if (!viewer || typeof viewer.showModal !== 'function') return;
+    var img = viewer.querySelector('.v-img'), count = viewer.querySelector('.v-count'),
+        text = viewer.querySelector('.v-text'), thumbs = viewer.querySelector('.v-thumbs'),
+        prev = viewer.querySelector('.v-prev'), next = viewer.querySelector('.v-next');
+    var items = [], index = 0;
+
+    function label(fr, en) { return document.documentElement.dataset.lang === 'en' ? en : fr; }
+
+    function show(i) {
+      index = (i + items.length) % items.length;
+      var item = items[index];
+      img.src = item.href;
+      img.alt = item.alt;
+      count.textContent = items.length > 1 ? (index + 1) + ' / ' + items.length : '';
+      text.innerHTML = item.caption;
+      Array.prototype.forEach.call(thumbs.children, function (b, k) {
+        b.setAttribute('aria-current', k === index ? 'true' : 'false');
+      });
+    }
+
+    function open(links, start) {
+      items = links.map(function (a) {
+        var pic = a.querySelector('img'), cap = a.parentNode.querySelector('figcaption');
+        return { href: a.getAttribute('href'), alt: pic ? pic.alt : '', caption: cap ? cap.innerHTML : '' };
+      });
+      thumbs.innerHTML = '';
+      items.forEach(function (item, k) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'v-thumb';
+        b.setAttribute('aria-label', label('Photo ', 'Photo ') + (k + 1));
+        var t = document.createElement('img');
+        t.src = item.href; t.alt = '';
+        b.appendChild(t);
+        b.addEventListener('click', function () { show(k); });
+        thumbs.appendChild(b);
+      });
+      var several = items.length > 1;
+      prev.hidden = next.hidden = thumbs.hidden = !several;
+      prev.setAttribute('aria-label', label('Photo précédente', 'Previous photo'));
+      next.setAttribute('aria-label', label('Photo suivante', 'Next photo'));
+      show(start);
+      document.documentElement.classList.add('viewer-open');
+      viewer.showModal();
+    }
+
+    document.querySelectorAll('.gallery').forEach(function (gallery) {
+      var links = Array.prototype.slice.call(gallery.querySelectorAll('figure > a[href]'));
+      links.forEach(function (a, k) {
+        a.addEventListener('click', function (e) {
+          if (e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+          e.preventDefault();
+          open(links, k);
+        });
+      });
+    });
+
+    prev.addEventListener('click', function () { show(index - 1); });
+    next.addEventListener('click', function () { show(index + 1); });
+    viewer.querySelector('.v-close').addEventListener('click', function () { viewer.close(); });
+    // Un clic sur le fond (hors image, boutons et vignettes) ferme la visionneuse.
+    viewer.addEventListener('click', function (e) {
+      if (e.target.closest('.v-img, button, .v-cap')) return;
+      viewer.close();
+    });
+    viewer.addEventListener('keydown', function (e) {
+      if (items.length < 2) return;
+      if (e.key === 'ArrowLeft') { show(index - 1); e.preventDefault(); }
+      if (e.key === 'ArrowRight') { show(index + 1); e.preventDefault(); }
+    });
+    viewer.addEventListener('close', function () {
+      document.documentElement.classList.remove('viewer-open');
+      img.src = 'data:,';
+    });
+  })();
+</script>
 
 <script>
   // Langue : choix mémorisé, sinon celle du navigateur ; le français s'affiche aussi sans JavaScript.
